@@ -1,0 +1,21 @@
+export default function Upload() {
+  return (
+    <main style={{ padding: '2rem', fontFamily: 'system-ui' }}>
+      <div style={{ maxWidth: '800px', margin: '0 auto' }}>
+        <h1>📤 Subir PDF de Orden de Compra</h1>
+        <p style={{ color: '#666', marginTop: '1rem' }}>
+          Sprint 2 - Próximamente
+        </p>
+        <p style={{ marginTop: '2rem', color: '#999' }}>
+          Aquí podrás:
+        </p>
+        <ul style={{ marginTop: '1rem', color: '#999', lineHeight: '1.8' }}>
+          <li>Cargar un PDF de orden de compra</li>
+          <li>Gemini extraerá automáticamente los ítems</li>
+          <li>Se validarán los SKUs contra el catálogo</li>
+          <li>Podrás revisar y corregir antes de guardar</li>
+        </ul>
+      </div>
+    </main>
+  );
+}
